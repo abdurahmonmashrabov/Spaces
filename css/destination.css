@@ -31,10 +31,10 @@ h1,h2,h3,h4{
     font-family: 'Bellefair',serif;
 }
 p{
-    font-family: 'Barlow',serif;
+    font-family: 'Barlow',sans-serif;
 }
 a,strong{
-    font-family: 'Barlow Condensed',serif;
+    font-family: 'Barlow Condensed',sans-serif;
 }
 *{
     padding: 0;
@@ -45,8 +45,19 @@ a,strong{
 }
 body{
     height: 100vh;
+    background-image: url(../images/moon.png);
+    background-repeat: no-repeat;
+    background-position: cover;
+    background-size: cover;
 }
 .containers{
     max-width: 1150px;
     margin: 0 auto;
+}
+
+header{
+    background-image: url(../images/bg.png);
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 830px 96px;
 }
